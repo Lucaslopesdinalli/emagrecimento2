@@ -1,0 +1,83 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #1a1a1a; }
+
+.hero { background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 60%, #40916c 100%); color: #fff; padding: 60px 20px 50px; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -50px; right: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.04); border-radius: 50%; }
+.badge-top { display: inline-block; background: #f4a261; color: #fff; font-size: 12px; font-weight: 700; padding: 6px 16px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(28px, 6vw, 52px); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+.hero h1 span { color: #95d5b2; }
+.hero p { font-size: clamp(15px, 2.5vw, 18px); opacity: 0.9; max-width: 560px; margin: 0 auto 28px; line-height: 1.6; }
+.tag-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 0; }
+.tag { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); color: #fff; font-size: 13px; padding: 6px 14px; border-radius: 20px; }
+
+.social-proof { background: #f9fafb; padding: 18px 20px; text-align: center; border-bottom: 1px solid #e5e7eb; }
+.social-proof p { font-size: 14px; color: #6b7280; }
+.social-proof strong { color: #16a34a; }
+
+.section { padding: 52px 20px; max-width: 700px; margin: 0 auto; }
+.section-title { font-size: clamp(22px, 4vw, 32px); font-weight: 800; color: #111; margin-bottom: 12px; line-height: 1.25; }
+.section-sub { font-size: 16px; color: #555; margin-bottom: 32px; line-height: 1.6; }
+
+.problem-box { background: #fff5f5; border-left: 4px solid #ef4444; border-radius: 8px; padding: 20px 24px; margin-bottom: 16px; }
+.problem-box p { font-size: 15px; color: #374151; line-height: 1.6; }
+.problem-box p::before { content: '✗ '; color: #ef4444; font-weight: 700; }
+
+.solution-box { background: #f0fdf4; border-left: 4px solid #16a34a; border-radius: 8px; padding: 20px 24px; margin-bottom: 16px; }
+.solution-box p { font-size: 15px; color: #374151; line-height: 1.6; }
+.solution-box p::before { content: '✓ '; color: #16a34a; font-weight: 700; }
+
+.what-you-get { background: #f9fafb; padding: 52px 20px; }
+.what-title { text-align: center; font-size: clamp(22px, 4vw, 30px); font-weight: 800; margin-bottom: 32px; color: #111; }
+.items-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; max-width: 700px; margin: 0 auto; }
+.item-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; display: flex; gap: 14px; align-items: flex-start; }
+.item-icon { width: 40px; height: 40px; min-width: 40px; background: #dcfce7; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+.item-card h4 { font-size: 14px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.item-card p { font-size: 13px; color: #6b7280; line-height: 1.5; }
+
+.testimonials { padding: 52px 20px; max-width: 700px; margin: 0 auto; }
+.testi-title { font-size: clamp(22px, 4vw, 30px); font-weight: 800; text-align: center; margin-bottom: 32px; }
+.testi-grid { display: grid; gap: 16px; }
+.testi-card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px 22px; }
+.testi-stars { color: #f59e0b; font-size: 16px; margin-bottom: 10px; }
+.testi-card p { font-size: 15px; color: #374151; line-height: 1.6; margin-bottom: 14px; font-style: italic; }
+.testi-author { display: flex; align-items: center; gap: 10px; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #fff; }
+.testi-author span { font-size: 13px; font-weight: 600; color: #374151; }
+.testi-author small { display: block; font-size: 12px; color: #9ca3af; }
+
+.offer-section { background: linear-gradient(135deg, #1a472a, #2d6a4f); padding: 60px 20px; text-align: center; }
+.offer-box { background: #fff; border-radius: 20px; max-width: 480px; margin: 0 auto; padding: 36px 28px; box-shadow: 0 20px 60px rgba(0,0,0,0.15); }
+.offer-badge { display: inline-block; background: #ef4444; color: #fff; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+.offer-box h2 { font-size: 22px; font-weight: 800; color: #111; margin-bottom: 6px; }
+.offer-box p { font-size: 14px; color: #6b7280; margin-bottom: 24px; }
+.price-row { margin-bottom: 8px; }
+.price-old { font-size: 18px; color: #9ca3af; text-decoration: line-through; margin-bottom: 4px; }
+.price-new { font-size: 52px; font-weight: 900; color: #16a34a; line-height: 1; }
+.price-new sup { font-size: 24px; vertical-align: super; }
+.price-new small { font-size: 20px; }
+.price-note { font-size: 13px; color: #6b7280; margin-bottom: 28px; margin-top: 4px; }
+.cta-btn { display: block; background: #16a34a; color: #fff; font-size: 18px; font-weight: 800; padding: 18px 24px; border-radius: 12px; border: none; cursor: pointer; text-decoration: none; width: 100%; text-align: center; transition: background 0.2s; letter-spacing: 0.3px; }
+.cta-btn:hover { background: #15803d; }
+.cta-sub { font-size: 12px; color: #9ca3af; margin-top: 12px; }
+.guarantee { display: flex; align-items: center; gap: 10px; background: #f9fafb; border-radius: 10px; padding: 14px 16px; margin-top: 20px; }
+.guarantee-icon { font-size: 28px; min-width: 36px; }
+.guarantee p { font-size: 12px; color: #374151; line-height: 1.5; text-align: left; }
+.guarantee strong { color: #111; }
+
+.urgency { background: #fef2f2; border: 2px solid #fecaca; border-radius: 12px; padding: 16px 20px; margin-top: 20px; text-align: center; }
+.urgency p { font-size: 14px; color: #dc2626; font-weight: 600; }
+.urgency small { font-size: 12px; color: #ef4444; }
+
+.faq { padding: 52px 20px; max-width: 640px; margin: 0 auto; }
+.faq-title { font-size: clamp(20px, 4vw, 28px); font-weight: 800; text-align: center; margin-bottom: 32px; }
+.faq-item { border-bottom: 1px solid #e5e7eb; padding: 18px 0; }
+.faq-q { font-size: 15px; font-weight: 700; color: #111; margin-bottom: 8px; }
+.faq-a { font-size: 14px; color: #6b7280; line-height: 1.6; }
+
+.footer { background: #111; color: #9ca3af; text-align: center; padding: 28px 20px; font-size: 13px; }
+.footer a { color: #6b7280; text-decoration: underline; }
+
+@media (max-width: 480px) {
+  .price-new { font-size: 42px; }
+  .items-grid { grid-template-columns: 1fr; }
+}
